@@ -7,6 +7,15 @@
     <description>Signed YEP app updates.</description>
     <language>en</language>
     <item>
+      <title>Version 0.2.16 - Last words and steadier screenshots</title>
+      <pubDate>Mon, 21 Dec 2026 14:58:54 GMT</pubDate>
+      <sparkle:version>1797864906</sparkle:version>
+      <sparkle:shortVersionString>0.2.16</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/jchrysler/YEP-updates/releases/download/v0.2.16/YEP.dmg" length="18482149" type="application/x-apple-diskimage" sparkle:edSignature="KRHuVWujNVM/nS81d2sjJa+fMcOZUn5y9yEwBSpS0o38TnyXLnxgV0XNvUnCJpHMN/8tICRtShhzMFn7qt8qAw==" />
+      <description><![CDATA[<ul><li>If you are still speaking when you release the push-to-talk key, YEP can wait up to half a second longer. The microphone can stay on for up to 0.95 seconds after release. Press Esc to cancel.</li><li>The screenshot outline, magnifier, and size label move more smoothly as you drag.</li><li>Copy text from part of the screen with Shift-Command-O.</li><li>Long screenshots use less memory and handle fixed footers more consistently.</li></ul>]]></description>
+    </item>
+    <item>
       <title>Version 0.2.15 - Microphone test and recovery</title>
       <pubDate>Sun, 01 Nov 2026 01:06:04 GMT</pubDate>
       <sparkle:version>1793394629</sparkle:version>
