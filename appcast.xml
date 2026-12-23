@@ -7,6 +7,15 @@
     <description>Signed YEP app updates.</description>
     <language>en</language>
     <item>
+      <title>Version 0.2.18 - Crop screenshots and switch pages faster</title>
+      <pubDate>Wed, 23 Dec 2026 18:16:44 GMT</pubDate>
+      <sparkle:version>1797985154</sparkle:version>
+      <sparkle:shortVersionString>0.2.18</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/jchrysler/YEP-updates/releases/download/v0.2.18/YEP.dmg" length="28860656" type="application/x-apple-diskimage" sparkle:edSignature="q4cnFi2/zx0ECLt1/HUDtz4Nbbaf+/r9DxZ22Xr6fus9eM7oKNILVpLZnDqAywVL59cTZx/v/KW9kLALhpI2Cw==" />
+      <description><![CDATA[<ul><li>Press X in the screenshot editor, drag to select an area, then press Return to crop. Press Esc to cancel or Command-Z to undo.</li><li>Switch between Dictations, Screenshots, and Microphone without seeing the previous page linger.</li><li>Choose an input or open Test &amp; Repair Microphone from the Microphone menu.</li><li>If a microphone takes too long to connect, YEP now reports the problem so you can retry or choose another input.</li></ul>]]></description>
+    </item>
+    <item>
       <title>Version 0.2.16 - Last words and steadier screenshots</title>
       <pubDate>Mon, 21 Dec 2026 14:58:54 GMT</pubDate>
       <sparkle:version>1797864906</sparkle:version>
